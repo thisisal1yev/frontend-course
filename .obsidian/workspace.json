@@ -1,0 +1,205 @@
+{
+  "main": {
+    "id": "e0706fcedf3679e3",
+    "type": "split",
+    "children": [
+      {
+        "id": "2450c65015397db3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "83923cb4f76f73ee",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "b94af448d95ef057",
+    "type": "split",
+    "children": [
+      {
+        "id": "1a1f10e3eecebb14",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fa11ecc6e454975d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "99aeddd38decfe13",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "1042482852ba670b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "8cadf773ee6d7c84",
+    "type": "split",
+    "children": [
+      {
+        "id": "37c9d2fde8244535",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "34ecef9e69f431b9",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "9f99f607cebc99db",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "3868ddb3a0f7243f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "2db1700bf4653edc",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "4ae6d2104a6d83b2",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Untitled.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Untitled"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "fa11ecc6e454975d",
+  "lastOpenFiles": [
+    "course-materials/module-1-foundation/week-01-html-basics/lesson-02.md",
+    "course-materials/module-1-foundation/week-01-html-basics/lesson-03.md",
+    "course-materials/module-1-foundation/_template-lesson.md",
+    "course-materials/module-1-foundation/week-02-html-forms-lists/lesson-06.md",
+    "course-materials/module-1-foundation/week-02-html-forms-lists/lesson-05.md",
+    "course-materials/module-1-foundation/week-01-html-basics/lesson-01.md",
+    "module-1-foundation/week-01-html-basics/lesson-03.md",
+    "course-materials/module-1-foundation/week-02-html-forms-lists/lesson-04.md",
+    "course-materials/module-1-foundation/week-02-html-forms-lists/lesson-04.md.tmp.59518.1774454389384",
+    "course-materials/module-1-foundation/week-02-html-forms-lists",
+    "course-materials/module-3-advanced",
+    "course-materials/module-2-intermediate",
+    "course-materials",
+    "module-1-foundation/week-01-html-basics/lesson-02.md.tmp.40301.1774453265582",
+    "Plan.md",
+    "module-1-foundation/week-01-html-basics/lesson-01.md.tmp.40301.1774453204681",
+    "course-materials/module-1-foundation/week-01-html-basics",
+    "Tech versions.md",
+    "Untitled 1.base",
+    "Untitled.base",
+    "Welcome.md",
+    "Untitled.md"
+  ]
+}
